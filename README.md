@@ -1,8 +1,8 @@
-# 👩🏻‍💻 Miguel penha
+# 👨‍💻 Miguel penha
 
 
 
-Me chamo Miguel Penha Castro Marques, tenho 18 anos. Concluí o ensino médio no COLUN-UFMA. Atualmente, estou cursando Ciencia da computação UFFS. Sou apaixonado por tecnologia .
+Me chamo Miguel Penha Castro Marques, tenho 18 anos. Concluí o ensino médio no COLUN-UFMA. Atualmente, estou cursando Ciencia da computação UFFS.
 
 ---
 
